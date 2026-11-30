@@ -44,6 +44,11 @@ but that is not automatically verified.
    $ sudo dnf install automake gcc git libtool make openssl-devel \
                       readline-devel wget
 
+   For openSUSE it is recommended to do the following before building:
+
+   $ sudo zypper install automake gcc git libtool make libopenssl-devel \
+                         readline-devel wget
+
    For MacOS with Xcode and homebrew installed, it is recommended to do the
 following before building:
 
